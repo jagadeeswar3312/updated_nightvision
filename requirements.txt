@@ -1,0 +1,22 @@
+# Night Vision Video Enhancement - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+torch>=1.9.0              # Deep learning framework
+torchvision>=0.10.0       # Torchvision utilities
+opencv-python>=4.5.0      # Computer vision library (must be >= 4.5 for dnn_superres)
+numpy>=1.19.0             # Numerical computations
+
+# Optional but recommended
+# Uncomment to install:
+
+# For GPU acceleration (optional, but highly recommended)
+# torch-cuda               # CUDA support (install via conda if needed)
+
+# For better video codec support
+# opencv-contrib-python   # Additional OpenCV modules
+
+# Development tools
+# jupyter>=1.0.0           # Interactive notebooks
+# matplotlib>=3.3.0        # Plotting
+# tensorboard>=2.0.0       # Training visualization
